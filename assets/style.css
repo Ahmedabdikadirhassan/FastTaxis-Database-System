@@ -1,0 +1,247 @@
+/* FastTaxis Theme: Yellow + Black + White */
+:root{
+  --yellow: #ffde59;
+  --black: #111111;
+  --white: #ffffff;
+  --border: rgba(0,0,0,0.12);
+  --muted: rgba(0,0,0,0.65);
+  --shadow: 0 10px 30px rgba(0,0,0,0.10);
+  --radius: 18px;
+}
+
+*{ box-sizing: border-box; }
+
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--yellow) !important;   /* force yellow */
+  color: var(--black);
+}
+
+/* If you wrap content in a container, keep it transparent so yellow shows */
+.container,
+.page,
+.wrapper,
+main{
+  background: transparent !important;
+}
+
+/* Layout helpers */
+.topbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 26px 40px 10px;
+}
+
+.brand{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand img{
+  height: 46px;
+  width: auto;
+  display: block;
+}
+login_logo{
+	 width:120px;
+    margin-bottom:10px;
+}
+.brand .title{
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  margin: 0;
+}
+
+/* Action buttons (Reports/Manage Users/View Jobs/Logout etc.) */
+.actions{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn{
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 16px;
+  background: var(--black);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid var(--black);
+  transition: transform 0.08s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover{
+  background: var(--white);
+  color: var(--black);
+  transform: translateY(-1px);
+}
+
+.btn-yellow{
+  background: var(--white);
+  color: var(--black);
+  border-color: var(--white);
+}
+
+.btn-yellow:hover{
+  background: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+
+/* Dashboard content area */
+.content{
+  padding: 10px 40px 40px;
+}
+
+.helper-text{
+  margin-top: 14px;
+  color: var(--black);
+  font-weight: 600;
+}
+
+/* Cards row */
+.cards{
+  display: grid;
+  grid-template-columns: repeat(6, minmax(170px, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+/* clickable card */
+.card{
+  display: block;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 18px 16px;
+  text-decoration: none;
+  color: var(--black);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.card:hover{
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.card .label{
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.card .value{
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1;
+  margin: 0;
+}
+
+/* Tables (for list pages) */
+.table-wrap{
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td{
+  padding: 12px 10px;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  text-align: left;
+  color: var(--black);
+}
+
+th{
+  font-weight: 800;
+}
+
+tr:hover td{
+  background: rgba(255, 222, 89, 0.25);
+}
+
+/* Forms */
+.form-card{
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  max-width: 820px;
+}
+
+label{
+  font-weight: 700;
+}
+
+input, select, textarea{
+  width: 100%;
+  padding: 12px 12px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.18);
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus{
+  border-color: rgba(0,0,0,0.6);
+}
+
+/* Small screens */
+@media (max-width: 1200px){
+  .cards{ grid-template-columns: repeat(3, minmax(170px, 1fr)); }
+}
+
+@media (max-width: 760px){
+  .topbar{ padding: 18px 16px 8px; flex-direction: column; align-items: flex-start; }
+  .content{ padding: 10px 16px 30px; }
+  .brand .title{ font-size: 32px; }
+  .cards{ grid-template-columns: repeat(2, minmax(150px, 1fr)); }
+  .card .value{ font-size: 44px; }
+}
+
+/* LOGIN PAGE CENTER */
+
+.center-box{
+    width:420px;
+    margin:80px auto;
+    padding:40px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.center-box img{
+    width:220px;
+    margin-bottom:15px;
+}
+
+.center-box .form{
+    text-align:left;
+}
+
+.center-box .btn{
+    width:100%;
+    margin-top:10px;
+}
